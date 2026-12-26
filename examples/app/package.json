@@ -9,10 +9,10 @@
 		"preview": "vite preview"
 	},
 	"devDependencies": {
-		"@hono/node-server": "^2.1.0",
+		"@hono/node-server": "^2.2.0",
 		"@sveltejs/kit": "^3.1.0",
 		"@sveltejs/vite-plugin-svelte": "^7.3.0",
-		"hono": "^4.13.0",
+		"hono": "^5.0.6",
 		"svelte": "^5.57.1",
 		"@medicomind/svelte-adapter-hono": "*",
 		"vite": "^8.3.0"

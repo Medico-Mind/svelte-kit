@@ -20,7 +20,7 @@
 npm install --save-dev @medicomind/svelte-adapter-hono hono @hono/node-server
 ```
 
-`@sveltejs/kit` (3.x), `hono` (4.13+) and `@hono/node-server` (2.1+) are peer dependencies — the emitted build bundles the Hono version installed in **your** project. Requires Node ≥ 22.17 (same as SvelteKit 3).
+`@sveltejs/kit` (3.x), `hono` (5.x) and `@hono/node-server` (2.1.4+) are peer dependencies — the emitted build bundles the Hono version installed in **your** project. Requires Node ≥ 22.17 (same as SvelteKit 3).
 
 ## Usage
 

@@ -55,8 +55,8 @@ body:
       label: Environment
       description: SvelteKit / hono / @hono/node-server versions, OS, package manager.
       placeholder: |
-        @sveltejs/kit: 2.x
-        hono: 4.x
+        @sveltejs/kit: 3.x
+        hono: 5.x
         @hono/node-server: 2.x
         OS: ...
   - type: checkboxes
